@@ -3,16 +3,16 @@ import { View, Text, Button, Alert } from 'react-native';
 export default function App() {
   return (
     <View>
-      <Text>EDUAPP</Text>
-      <Text>Menú principal</Text>
+      <Text>Josue Auquilla</Text>
+      <Text>Mi agenda</Text>
       <Text>UNIDAD EDUCATIVA TECNICO SALESIANO</Text>
       
-      <Button title="Oferta academica"
-        onPress={() => Alert.alert('OFerta academica', 'OFertas')} />
-      <Button title="Contactos"
-        onPress={() => Alert.alert('Contactos', 'Contactos')} />
-      <Button title="Horario"
-        onPress={() => Alert.alert('Horario', 'Horario')} />
+      <Button title="Clases"
+        onPress={() => Alert.alert('Clases', 'OFertas')} />
+      <Button title="Actividades"
+        onPress={() => Alert.alert('Actividades', 'Contactos')} />
+      <Button title="Recirdatorios"
+        onPress={() => Alert.alert('Recordatorios', 'Horario')} />
     </View>
   );
 }
